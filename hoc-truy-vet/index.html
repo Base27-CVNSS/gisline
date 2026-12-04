@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Từ tin rao đến quyền thuê bao · GISLINE</title>
+  <link rel="stylesheet" href="../style.css?v=redteam1">
+  <style>
+    main {max-width: 860px; margin: auto; padding-bottom: 4rem}
+    header {flex-wrap: wrap} a {color: #ff9aa5; text-underline-offset: .2em}
+    header a {margin-left: auto}
+    h1 {font-size: clamp(2.2rem, 6vw, 4.1rem); max-width: 19ch}
+    h2 {margin-bottom: .7rem} section, nav {padding: 1.5rem 0; border-top: 1px solid var(--line)}
+    nav ol {columns: 2; margin-bottom: 0} li {margin-bottom: .45em}
+    dt {font-size: 1rem; font-weight: 700; color: var(--text)}
+    dd {margin: .2rem 0 1rem; color: var(--muted); font: inherit}
+    details {padding: .85rem 0; border-top: 1px solid var(--line)}
+    summary {cursor: pointer; font-weight: 650} summary::marker {color: var(--red)}
+    .case {background: var(--panel); padding: 1.4rem; border-left: 3px solid var(--red)}
+    code {overflow-wrap: anywhere} @media(max-width: 550px){nav ol {columns: 1}}
+  </style>
+</head>
+<body>
+<header><b class="logo">⌖ GISLINE</b><a href="../">← Bản đồ truy vết</a></header>
+<main>
+<p class="kicker">GIS / NGHIÊN CỨU TÌNH HUỐNG</p>
+<h1>Từ tin rao đến quyền thuê bao</h1>
+<p class="sub">Một người mua chuyển tiền rồi nhìn thấy chữ Plus trên màn hình. Muốn biết họ thực sự nhận được gì, hãy nối ba việc xảy ra riêng biệt: trả tiền cho người bán, truy cập một tài khoản và được cấp quyền dùng gói.</p>
+<nav aria-label="Sáu bước truy vết"><b>Theo dấu một lần bán</b><ol>
+<li><a href="#tin-rao">Tin rao</a></li><li><a href="#tra-tien">Giao dịch</a></li><li><a href="#ban-giao">Bàn giao</a></li><li><a href="#cap-quyen">Tài khoản nhận quyền</a></li><li><a href="#khoi-phuc">Quyền khôi phục</a></li><li><a href="#mat-quyen">Mất quyền</a></li></ol></nav>
+<section id="tin-rao"><p class="kicker">01 / TIN RAO</p><h2>Người bán đã hứa điều gì?</h2>
+<p>Ghi nguyên văn lời chào bán, giá, thời hạn và thời điểm quan sát. “Giao tài khoản dùng một tháng” và “nâng gói trên tài khoản của bạn” là hai cam kết khác nhau. Giá rao chỉ cho biết người bán muốn thu bao nhiêu. Chi phí đầu vào, số người mua và khả năng giao hàng đều còn để ngỏ.</p></section>
+<section id="tra-tien"><p class="kicker">02 / GIAO DỊCH</p><h2>Tiền đã đi đâu?</h2>
+<p>Ghép biên nhận đã che thông tin cá nhân với đơn bán qua mã đơn, thời điểm, múi giờ và số tiền. Ghi rõ ai cung cấp chứng từ. Khoản người mua chuyển cho người bán và khoản cửa hàng ứng dụng quyết toán cho một thuê bao là hai giao dịch cần chứng từ riêng.</p></section>
+<section id="ban-giao"><p class="kicker">03 / BÀN GIAO</p><h2>Bốn kiểu bàn giao để phân biệt</h2>
+<dl>
+<dt>A · Thông tin đăng nhập</dt><dd>Người mua vào được một tài khoản có sẵn. Ghi mã tài khoản đã ẩn danh và ai quản lý kênh khôi phục. Khả năng đăng nhập hôm nay chưa xác định ai có thể lấy lại tài khoản ngày mai.</dd>
+<dt>B · Phiên đăng nhập</dt><dd>Người mua sử dụng một phiên đã mở. Phiên hết hạn có thể khiến người mua mất truy cập dù thuê bao vẫn còn hiệu lực. Trong hồ sơ chỉ ghi loại bàn giao và thời điểm; bỏ giá trị cookie, token, mật khẩu và mã xác thực.</dd>
+<dt>C · Khôi phục giao dịch mua trên tài khoản đang dùng</dt><dd>Ghi tài khoản trước và sau thao tác, trạng thái gói và nguồn xác nhận. Có thể người mua chỉ đang khôi phục thuê bao họ đã mua. OpenAI mô tả thuê bao di động gắn với tài khoản cửa hàng và tài khoản ChatGPT liên quan đến lần mua.</dd>
+<dt>D · Dùng chung tài khoản</dt><dd>Nhiều người mua có thể được giao quyền vào cùng một tài khoản. Đối chiếu mã tài khoản đã ẩn danh theo cùng quy ước. D là quan hệ giữa nhiều người dùng, nên có thể đồng thời xuất hiện với A hoặc B.</dd></dl></section>
+<section id="cap-quyen"><p class="kicker">04 / CẤP QUYỀN</p><h2>Giả thuyết nào giải thích được dữ kiện?</h2>
+<p>Mã giao dịch trả lời câu hỏi “lần mua nào?”. Mã tài khoản trả lời “ai nhận quyền?”. Bản ghi cấp quyền cho biết kết quả và thời điểm. Cần nối cả ba để điều tra cáo buộc cấp nhầm thuê bao.</p>
+<details open><summary>H1 · Bán lại quyền truy cập</summary><p>Nhiều lần bàn giao dẫn về cùng một mã tài khoản đã có Plus trước lần bán. Lời kể độc lập của hai người mua và lịch sử thuê bao phù hợp sẽ củng cố H1. Ảnh đại diện giống nhau là dấu vết yếu vì có thể sao chép.</p></details>
+<details><summary>H2 · Ưu đãi riêng cho từng tài khoản</summary><p>Mỗi tài khoản có bản ghi áp dụng ưu đãi và thời hạn phù hợp với điều khoản chiến dịch. Chứng cứ tốt là xác nhận ưu đãi gắn với từng tài khoản. Cùng hết hạn vào một ngày chỉ là đầu mối.</p></details>
+<details><summary>H3 · Nghi cấp cùng quyền mua cho nhiều tài khoản</summary><p>Với dữ liệu đối soát được phép xem, kiểm tra liệu hai tài khoản độc lập có thực sự được cấp quyền thành công từ cùng lần mua với thời hạn chồng lấn. Một mã giao dịch gốc xuất hiện nhiều dòng có thể phản ánh gia hạn, khôi phục hoặc ghi nhận lại sự kiện. Cần tách các dòng này trước khi đếm tài khoản thụ hưởng.</p></details>
+<details><summary>H4 · Nghi gán sai tài khoản khi khôi phục</summary><p>So sánh tài khoản được liên kết tại lần mua đầu tiên với tài khoản nhận quyền sau sự kiện khôi phục. Kiểm tra trạng thái trước và sau, kết quả cấp quyền và lịch sử điều chỉnh hợp lệ. H4 có thể giao với H3 nếu cùng tập chứng cứ cho thấy quyền trùng trên nhiều tài khoản.</p></details>
+<p>Apple cung cấp trường <code>appAccountToken</code> để nhà phát triển liên kết giao dịch với một tài khoản trong ứng dụng. Sự tồn tại của trường này không cho biết OpenAI đã triển khai từng bước kiểm tra ra sao. Trong hồ sơ GISLINE, H3 và H4 đều là giả thuyết chưa xác minh.</p></section>
+<section id="khoi-phuc"><p class="kicker">05 / KHÔI PHỤC</p><h2>Ai còn kiểm soát quyền truy cập?</h2>
+<p>Ở các mốc 30, 60 và 90 ngày, ghi riêng ba trạng thái: người mua có vào được tài khoản không, ai kiểm soát kênh khôi phục và thuê bao còn hiệu lực đến ngày nào. Người mua có thể quản lý email của mình trong khi gói dùng thử đã hết hạn. Những quan sát này mô tả quyền kiểm soát kỹ thuật; chúng chưa xác lập quyền sở hữu pháp lý.</p></section>
+<section id="mat-quyen"><p class="kicker">06 / MẤT QUYỀN</p><h2>Điều gì thực sự đã chấm dứt?</h2>
+<ul><li><b>Phiên bị đóng.</b> Ghi nhận thời điểm đăng xuất và trạng thái gói theo chứng từ độc lập.</li>
+<li><b>Vẫn đăng nhập được nhưng gói trở về Free.</b> So sánh ngày thay đổi với ngày hết ưu đãi, kỳ gia hạn và chứng từ hoàn tiền.</li>
+<li><b>Có thông báo thu hồi.</b> Ghi chính xác lý do nhà cung cấp nêu và tài khoản liên quan. Khi thông báo không nêu nguyên nhân, giữ kết luận ở mức chưa rõ.</li></ul></section>
+<section class="case"><p class="kicker">BÀI TẬP / DỮ LIỆU GIẢ LẬP</p><h2>Hai người mua, một hóa đơn</h2>
+<p>Ngày 1, Mai và An trả tiền cho hai đơn khác nhau. Mỗi người nhận cùng một ảnh hóa đơn. Ngày 2, cả hai đều nhìn thấy Plus. Ngày 31, Mai bị đăng xuất, còn An vẫn dùng được. Dữ kiện nào có thể phân biệt H1 với H3?</p>
+<details><summary>Xem lập luận</summary><p>Trước hết đối chiếu mã tài khoản đã ẩn danh. Nếu Mai và An dùng cùng tài khoản, H1 giải thích được cả hai ảnh Plus; phiên của Mai có thể đã hết hạn riêng. Nếu mã tài khoản khác nhau, cần bản ghi cho thấy cả hai thực sự được cấp quyền từ cùng giao dịch. Nếu mỗi người có xác nhận ưu đãi riêng, H2 phù hợp hơn. Cùng một ảnh hóa đơn chỉ chứng minh hai người nhận cùng một hình ảnh.</p></details></section>
+<section><h2>Nguồn đối chiếu</h2>
+<ul><li><a href="https://help.openai.com/en/articles/20001056">OpenAI · Liên kết giữa tài khoản và thuê bao di động</a></li>
+<li><a href="https://help.openai.com/en/articles/8381046">OpenAI · Điều kiện ưu đãi và dùng thử</a></li>
+<li><a href="https://developer.apple.com/documentation/appstoreserverapi/appaccounttoken">Apple · Liên kết giao dịch với tài khoản ứng dụng</a></li></ul></section>
+</main></body></html>
