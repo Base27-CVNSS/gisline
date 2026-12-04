@@ -2,12 +2,14 @@
 <html lang="vi">
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>GISLINE · Hồ sơ truy vết</title><link rel="stylesheet" href="style.css">
-<header><b class="logo">◎ GISLINE</b><span>Không gian truy vết</span></header>
-<main><p class="kicker">HỒ SƠ GIS–001</p><h1>Truy vết tài khoản Plus</h1>
+<header><b class="logo"><i aria-hidden="true">⌖</i> GISLINE</b><span>RED TEAM / ĐIỀU TRA SỐ</span></header>
+<main><p class="kicker">GIS / HỒ SƠ 001</p><h1>Truy vết tài khoản Plus</h1>
 <p class="sub">Hồ sơ giả lập về tài khoản được rao bán giá thấp. Thời gian và liên hệ giữa các quốc gia dùng để minh họa.</p>
+<dl id="metrics" aria-label="Thống kê theo bộ lọc"></dl>
 <section class="layout"><article><div class="bar"><h2>Bản đồ liên hệ</h2><label>Giai đoạn <select id="stage"><option value="">Tất cả</option></select></label></div>
-<div class="map"><svg id="map" viewBox="0 0 1080 450" aria-label="Các điểm đại diện quốc gia trong hồ sơ"><defs><pattern id="grid" width="90" height="90" patternUnits="userSpaceOnUse"><path d="M0 90V0H90" fill="none" stroke="#bdcecc" stroke-width=".8"/></pattern></defs><rect width="1080" height="450" fill="url(#grid)"/><image href="world.svg" width="1080" height="450"/><g id="links"></g><g id="points"></g></svg></div>
+<div class="map"><svg id="map" viewBox="0 0 1080 450" aria-label="Các điểm đại diện quốc gia trong hồ sơ"><defs><pattern id="grid" width="90" height="90" patternUnits="userSpaceOnUse"><path d="M0 90V0H90" fill="none" stroke="#3c2d33" stroke-width=".8"/></pattern></defs><rect width="1080" height="450" fill="url(#grid)"/><image href="world.svg" width="1080" height="450"/><g id="links"></g><g id="points"></g></svg></div>
 <footer><span>● Điểm đại diện &nbsp; ┄ Liên hệ giả định</span><span>Natural Earth · WGS84</span></footer></article>
 <aside aria-live="polite"><p class="kicker">CHI TIẾT SỰ KIỆN</p><div id="detail"></div></aside></section>
 <section class="log"><h2>Dòng thời gian</h2><p class="sub">Thời gian tương đối tính từ đầu hồ sơ.</p><div id="timeline"></div></section></main>
+<dialog id="brief" aria-labelledby="brief-title"><div class="dialog-bar"><span class="kicker">GISLINE / PHÂN TÍCH ĐIỂM</span><form method="dialog"><button class="close" autofocus aria-label="Đóng phân tích">×</button></form></div><div id="brief-body"></div></dialog>
 <script src="app.js"></script></html>
